@@ -1,0 +1,15 @@
+{
+    "defaultElectricityRate": 0.15,
+    "highConsumptionThreshold": 5,
+    "notificationDuration": 5000,
+    "energyTips": [
+        {
+            "title": "Refrigerator Efficiency",
+            "content": "Keep your refrigerator at 37-40°F and freezer at 0°F for optimal efficiency. Make sure the door seals are tight."
+        },
+        {
+            "title": "Laundry Savings",
+            "content": "Wash clothes in cold water when possible. 90% of energy used by washing machines goes to heating water."
+        }
+    ]
+}
